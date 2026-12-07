@@ -10,7 +10,7 @@ on:
 jobs:
   build:
     # ubuntu-latest is 26.04 now, where setup-ruby cannot install Ruby 3.3.9.
-    runs-on: ubuntu-24.04
+    runs-on: ubuntu-26.04
     name: Ruby ${{ matrix.ruby }}
     strategy:
       matrix:
